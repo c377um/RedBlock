@@ -1,0 +1,42 @@
+# Wie lange darf ein Spieler inaktiv sein bevor Fatigue kommt (in Sekunden)
+idle-seconds: 300
+
+# Intervall der Prüfung in Sekunden
+check-interval-seconds: 10
+
+# Mining Fatigue Level (Level 10 = amplifier 9)
+fatigue-level: 10
+
+# Rotation / Blickänderung in Grad, ab der Bewegung als aktiv gilt
+min-rotation-delta: 2.0
+
+# Alignment-Schwelle zwischen Blickrichtung und Bewegungsrichtung (cos-Wert)
+alignment-dot-threshold: 0.7
+
+# GameModes ausschließen
+exclude-gamemodes:
+  - CREATIVE
+  - SPECTATOR
+
+# Feedback im Chat anzeigen
+chat-feedback: true
+
+# Wie lange (in Millisekunden) echte Bewegung „nachhinkt“, sodass ein Block-Break
+# danach noch als legitimer Input zählt.
+real-motion-grace-ms: 3000
+
+# Abuse-Logging: Spieler, die während Mining Fatigue abbauen
+abuse:
+  enable: true
+  window-seconds: 30
+  break-threshold: 5
+  alert-console: true
+  alert-player-with-perm: true
+  alert-permission: redblock.alert
+
+messages:
+  fatigue-applied: "&cMining Fatigue aktiviert wegen Inaktivität."
+  fatigue-removed: "&aMining Fatigue entfernt dank Aktivität."
+  reload-success: "&aRedBlock: Konfiguration neu geladen."
+  reload-fail: "&cRedBlock: Fehler beim Laden der Konfiguration."
+  abuse-detected: "&c[RedBlock] Verdacht: Spieler &e%player% &cbricht &e%count% &cBlöcke während Mining Fatigue."
